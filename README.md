@@ -17,7 +17,7 @@ I'm interested in software engineering, machine learning, and backend developmen
 
 **Languages**  
 
-![Languages](https://skillicons.dev/icons?i=python,java,c,ts,php,ocaml,cs)
+![Languages](https://skillicons.dev/icons?i=python,java,c,ts,php,ocaml)
 <img src="https://api.iconify.design/vscode-icons/file-type-sql.svg" width="48" height="48" alt="SQL" />
 
 **Backend & Infrastructure**  
